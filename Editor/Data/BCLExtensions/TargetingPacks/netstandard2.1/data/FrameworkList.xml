@@ -1,0 +1,14 @@
+<FileList Name="Unity BCL Extensions for netstandard2.1" TargetFrameworkIdentifier=".NETStandard" TargetFrameworkVersion="2.1" FrameworkName="Unity.BCLExtensions">
+  <File Path="ref/Microsoft.Bcl.AsyncInterfaces.dll" Type="Managed" AssemblyName="Microsoft.Bcl.AsyncInterfaces" PublicKeyToken="cc7b13ffcd2ddd51" AssemblyVersion="8.0.0.0" FileVersion="8.0.23.53103" />
+  <File Path="ref/Microsoft.Extensions.DependencyInjection.Abstractions.dll" Type="Managed" AssemblyName="Microsoft.Extensions.DependencyInjection.Abstractions" PublicKeyToken="adb9793829ddae60" AssemblyVersion="8.0.0.0" FileVersion="8.0.1024.46610" />
+  <File Path="ref/Microsoft.Extensions.Logging.Abstractions.dll" Type="Managed" AssemblyName="Microsoft.Extensions.Logging.Abstractions" PublicKeyToken="adb9793829ddae60" AssemblyVersion="8.0.0.0" FileVersion="8.0.1325.6609" />
+  <File Path="analyzers/dotnet/roslyn4.0/cs/Microsoft.Extensions.Logging.Generators.dll" Type="Analyzer" AssemblyName="Microsoft.Extensions.Logging.Generators" PublicKeyToken="adb9793829ddae60" AssemblyVersion="8.0.12.6609" FileVersion="8.0.12.6609" Language="cs" />
+  <File Path="ref/System.Collections.Immutable.dll" Type="Managed" AssemblyName="System.Collections.Immutable" PublicKeyToken="b03f5f7f11d50a3a" AssemblyVersion="8.0.0.0" FileVersion="8.0.23.53103" />
+  <File Path="ref/System.Diagnostics.DiagnosticSource.dll" Type="Managed" AssemblyName="System.Diagnostics.DiagnosticSource" PublicKeyToken="cc7b13ffcd2ddd51" AssemblyVersion="8.0.0.0" FileVersion="8.0.424.16909" />
+  <File Path="ref/System.IO.Hashing.dll" Type="Managed" AssemblyName="System.IO.Hashing" PublicKeyToken="cc7b13ffcd2ddd51" AssemblyVersion="8.0.0.0" FileVersion="8.0.23.53103" />
+  <File Path="ref/System.Reflection.Metadata.dll" Type="Managed" AssemblyName="System.Reflection.Metadata" PublicKeyToken="b03f5f7f11d50a3a" AssemblyVersion="8.0.0.0" FileVersion="8.0.1024.46610" />
+  <File Path="ref/System.Runtime.CompilerServices.Unsafe.dll" Type="Managed" AssemblyName="System.Runtime.CompilerServices.Unsafe" PublicKeyToken="b03f5f7f11d50a3a" AssemblyVersion="6.0.0.0" FileVersion="6.100.225.20307" />
+  <File Path="ref/System.Text.Encodings.Web.dll" Type="Managed" AssemblyName="System.Text.Encodings.Web" PublicKeyToken="cc7b13ffcd2ddd51" AssemblyVersion="8.0.0.0" FileVersion="8.0.23.53103" />
+  <File Path="ref/System.Text.Json.dll" Type="Managed" AssemblyName="System.Text.Json" PublicKeyToken="cc7b13ffcd2ddd51" AssemblyVersion="8.0.0.0" FileVersion="8.0.1825.31117" />
+  <File Path="analyzers/dotnet/roslyn4.0/cs/System.Text.Json.SourceGeneration.dll" Type="Analyzer" AssemblyName="System.Text.Json.SourceGeneration" PublicKeyToken="cc7b13ffcd2ddd51" AssemblyVersion="8.0.12.31117" FileVersion="8.0.12.31117" Language="cs" />
+</FileList>
